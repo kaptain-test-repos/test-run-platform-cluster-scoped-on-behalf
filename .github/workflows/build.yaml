@@ -8,8 +8,9 @@ on:
 
 jobs:
   build:
-    uses: kube-kaptain/buildon-github-actions/.github/workflows/kubernetes-run-platform-meta-environment.yaml@minor-env-build-fixes
+    uses: kube-kaptain/buildon-github-actions/.github/workflows/kubernetes-run-platform-meta-environment.yaml@gh-checks-retry-start
     permissions:
       contents: write
       packages: write
       checks: write
+      id-token: write
